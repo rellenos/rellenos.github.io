@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>deiyx.cat</title>
-  <meta name="description" content="Projectes de deiyx fets amb dades obertes de Catalunya. Xarxa: totes les línies de transport públic de Catalunya en un mapa.">
+  <meta name="description" content="Projectes de deiyx fets amb dades obertes de Catalunya. Xarxa: totes les línies de transport públic de Catalunya en un mapa. Barberà 3D: la ciutat en 3D amb el Cadastre i el planejament.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,6 +38,8 @@
     .card:hover { border-color: var(--accent); transform: translateY(-1px); }
     .tile { width: 64px; height: 64px; border-radius: 15px; background: #c8102e; display: grid; place-items: center; }
     .tile svg { width: 54px; height: 54px; }
+    .tile-dark { background: #1b1d21; }
+    @media (prefers-color-scheme: dark) { .tile-dark { background: #2a2e35; } }
     .card h3 { margin: 0; font-size: 20px; font-weight: 600; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
     .card h3 small { font-size: 14px; font-weight: 500; color: var(--accent); }
     .card p { margin: 6px 0 12px; color: var(--muted); }
@@ -87,6 +89,21 @@
             <h3>Xarxa <small>xarxa.deiyx.cat</small></h3>
             <p>Totes les línies de transport públic de Catalunya en un mapa: metro, FGC, Rodalies, tramvia, bus urbà i interurbà, llarga distància. Horaris i freqüències, bicis compartides, carrils bici i cobertura per municipi.</p>
             <div class="chips"><span>Mapa</span><span>GTFS</span><span>Dades obertes</span><span>Actualització setmanal</span></div>
+          </div>
+        </a>
+        <a class="card" href="https://barbera.deiyx.cat/">
+          <span class="tile tile-dark" aria-hidden="true">
+            <svg viewBox="0 0 32 32">
+              <path d="M5 26V15l5-3v14z" fill="#f2e3cf"/>
+              <path d="M11 26V8l7-3v21z" fill="#e9c9a4"/>
+              <path d="M19 26V12l8 2v12z" fill="#f2e3cf"/>
+              <path d="M4 26.5h24" stroke="#c8102e" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <div>
+            <h3>Barberà 3D <small>barbera.deiyx.cat</small></h3>
+            <p>Barberà del Vallès en 3D: cada edifici del Cadastre sobre el relleu de l'ICGC, pintat per ús, antiguitat, plantes o el que encara permet el planejament de l'AMB. Amb una línia de temps per veure com ha crescut la ciutat.</p>
+            <div class="chips"><span>3D</span><span>Cadastre</span><span>Planejament</span><span>Dades obertes</span></div>
           </div>
         </a>
       </div>
