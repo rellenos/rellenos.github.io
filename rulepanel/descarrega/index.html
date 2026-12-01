@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Descarrega RulePanel · deiyx.cat</title>
+  <meta name="description" content="Descarrega RulePanel per a Android: APK gratuït, versió 0.4.0, per a mòbils de 64 i de 32 bits.">
+  <link rel="icon" type="image/svg+xml" href="../img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../rulepanel.css">
+</head>
+<body>
+  <nav class="top wrap">
+    <a href="../" class="back">← RulePanel</a>
+    <a href="/" class="back">deiyx.cat</a>
+  </nav>
+
+  <header class="dl-head wrap">
+    <img class="logo" src="../img/logo.svg" alt="" width="72" height="72">
+    <div>
+      <h1>Descarrega RulePanel</h1>
+      <p>Versió 0.4.0 per a Android · gratis, directament d'aquí, sense compte ni pagament.</p>
+    </div>
+  </header>
+
+  <main class="dl-main wrap">
+    <!-- To publish a version: put both APKs in descarrega/<version>/, change the two links, sizes and SHA-256
+         below, the version in the header and the notes. -->
+    <section class="builds" aria-label="Fitxers">
+      <article class="build" id="b64" data-bits="64">
+        <h2>Mòbils de 2017 o posteriors <small>Recomanada per al teu mòbil</small></h2>
+        <p>La majoria de mòbils: processador de 64 bits (arm64-v8a).</p>
+        <a class="btn btn-main" href="0.4.0/rulepanel-arm64-v8a.apk" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          rulepanel-arm64-v8a.apk · 20,1 MB
+        </a>
+        <p class="hash">SHA-256 9f04f688636569d1048c128d83d3104a340b070c1eb9156094899fb560d83114</p>
+      </article>
+      <article class="build" id="b32" data-bits="32">
+        <h2>Mòbils més antics <small>Recomanada per al teu mòbil</small></h2>
+        <p>Processadors de 32 bits (armeabi-v7a). Prova aquesta si l'altra no s'instal·la.</p>
+        <a class="btn btn-main" href="0.4.0/rulepanel-armeabi-v7a.apk" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16"/></svg>
+          rulepanel-armeabi-v7a.apk · 17,8 MB
+        </a>
+        <p class="hash">SHA-256 a1bc74159919dd5e552603d30839914d0c34c705c31af46000b660c72f637e90</p>
+      </article>
+    </section>
+    <p class="small" id="detect" style="margin:0">Si no saps quina és la teva, descarrega la primera. Si en instal·lar-la surt «App no instal·lada» o «no compatible», prova amb l'altra.</p>
+
+    <div class="two">
+      <section class="panel">
+        <h2>Com s'instal·la</h2>
+        <ol>
+          <li>Descarrega l'APK des del mòbil.</li>
+          <li>Obre'l des de la notificació o des de <b>Fitxers › Baixades</b>.</li>
+          <li>Android demanarà permís per instal·lar apps d'aquest origen (el navegador o l'app de fitxers): activa'l només per a aquesta instal·lació.</li>
+          <li>Toca <b>Instal·la</b>. Per actualitzar més endavant, instal·la la versió nova per sobre: el perfil i les estadístiques es mantenen.</li>
+        </ol>
+        <p class="small" style="margin:16px 0 0">L'app només fa servir internet per enviar les frases que proposes. No té anuncis ni compte.</p>
+      </section>
+      <section class="panel notes">
+        <h2>Novetats de la 0.4</h2>
+        <h3>Un jugador</h3>
+        <p>Un concurs contra la Laura i el Jorge, dos rivals de la màquina amb caràcter propi, en tres dificultats i partides de 3, 5 o 7 rondes.</p>
+        <h3>Perfil</h3>
+        <p>Nom, avatar amb la teva inicial o una icona, i estadístiques: victòries, ratxa, millor ronda i el cara a cara amb cada rival. Es passa a un altre mòbil amb un codi.</p>
+        <h3>Menú nou</h3>
+        <p>Un jugador, Concurs, En línia (aviat) i Personalitzat, la partida clàssica amb les teves frases.</p>
+        <h3>0.3.5 i 0.3.4</h3>
+        <p>Ruleta nova de 24 gallons, ajustos a pantalla completa, guies de «Com es juga» i la ronda de prova ràpida al Concurs.</p>
+      </section>
+    </div>
+
+    <section class="panel">
+      <h2>També a itch.io</h2>
+      <p>Els mateixos fitxers són a <a href="https://deiyx.itch.io/rulepanel">deiyx.itch.io/rulepanel</a>, amb el registre de canvis i els comentaris. Allà, si vols, pots fer una aportació; aquí la descàrrega és directa.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>RulePanel © 2026 Deiyx Studio</span>
+    <span><a href="../">RulePanel</a> · <a href="/">deiyx.cat</a></span>
+  </footer>
+
+  <script>
+    // Recommend the build: Chrome on Android tells the bitness (User-Agent Client Hints); elsewhere, 64 bits.
+    (function () {
+      var pick = function (bits) {
+        var el = document.querySelector('.build[data-bits="' + bits + '"]');
+        if (el) el.classList.add('pick');
+      };
+      var uad = navigator.userAgentData;
+      if (uad && uad.getHighEntropyValues) {
+        uad.getHighEntropyValues(['bitness', 'architecture']).then(function (v) {
+          var bits = v.bitness === '32' ? '32' : '64';
+          pick(bits);
+          if (/android/i.test(navigator.userAgent) && v.bitness) {
+            document.getElementById('detect').textContent = 'El teu mòbil és de ' + v.bitness + ' bits: descarrega la versió marcada. Si en instal·lar-la surt «App no instal·lada», prova amb l’altra.';
+          }
+        }).catch(function () { pick('64'); });
+      } else {
+        pick('64');
+      }
+    })();
+  </script>
+</body>
+</html>

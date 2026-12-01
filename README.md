@@ -6,3 +6,12 @@ Portada del domini: llista de projectes, cadascun al seu subdomini.
 - DNS (Dinahosting): `deiyx.cat` amb registres A a 185.199.108.153, 185.199.109.153, 185.199.110.153 i
   185.199.111.153; `www` CNAME a `rellenos.github.io`; cada projecte, un CNAME propi (p. ex. `xarxa`).
 - Per afegir un projecte: una targeta `.card` més a `index.html`.
+
+## RulePanel
+
+- `rulepanel/`: pàgina del joc; `rulepanel/descarrega/`: descàrrega directa dels APK, alternativa a itch.io i sense pagaments.
+- Els APK són a `rulepanel/descarrega/<versió>/` (els de `D:\rp\itch\<versió>\apk`). Per publicar-ne una de nova: copia'ls en
+  una carpeta nova i canvia a `rulepanel/descarrega/index.html` els enllaços, les mides, els SHA-256 (`sha256sum *.apk`),
+  la versió i les novetats; i la versió a `rulepanel/index.html` i a la targeta de la portada. Cada fitxer ha de fer
+  menys de 100 MB (límit de GitHub).
+- Captures: `D:\rp\itch\<versió>\capturas\{dark,light}`, a `rulepanel/img/` amb el sufix del tema.
