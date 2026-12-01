@@ -45,7 +45,8 @@
     .cover { aspect-ratio: 16 / 9; display: grid; place-items: center; position: relative; overflow: hidden; }
     .cover svg.big { width: 38%; height: auto; }
     .cover-xarxa { background: radial-gradient(120% 120% at 20% 10%, #e8344d, #a50d25 70%); }
-    .cover-barbera { background: linear-gradient(180deg, #8fb4d9 0%, #cfdff0 62%, #e7dcc8 62.5%, #d8c8ad 100%); }
+    .cover-barbera { background: linear-gradient(180deg, #6fa3d8 0%, #a9cbeb 60%, #d6e7f5 100%); }
+    .cover-barbera svg.big { width: 34%; filter: drop-shadow(0 10px 18px rgba(30, 60, 100, .35)); }
     .cover-rp { background: #11141a; }
     .cover-rp picture { position: absolute; inset: 0; }
     .cover-rp img { width: 100%; height: 100%; object-fit: cover; }
@@ -109,16 +110,10 @@
 
         <a class="card" href="https://barbera.deiyx.cat/">
           <span class="cover cover-barbera" aria-hidden="true">
-            <svg class="big" viewBox="0 0 32 32">
-              <path d="M5 26V15l5-3v14z" fill="#f2e3cf"/>
-                            <path d="M11 26V8l7-3v21z" fill="#e9c9a4"/>
-              <path d="M19 26V12l8 2v12z" fill="#f2e3cf"/>
-              <path d="M19 12l4-3 4 5z" fill="#b5583a"/>
-              <path d="M3 26.5h26" stroke="#c8102e" stroke-width="1.6" stroke-linecap="round"/>
-            </svg>
+            <svg class="big" viewBox="0 0 32 32"><defs><clipPath id="bdc-clip"><rect width="32" height="32" rx="7"/></clipPath></defs><g clip-path="url(#bdc-clip)"><rect width="32" height="32" fill="#5a5d63"/><g transform="rotate(-20 16 16)"><rect x="-6" y="-6" width="7" height="7" rx="1" fill="#c1603d"/><rect x="3" y="-6" width="7" height="7" rx="1" fill="#f2e8d8"/><rect x="12" y="-6" width="7" height="7" rx="1" fill="#c1603d"/><rect x="21" y="-6" width="7" height="7" rx="1" fill="#b1aba1"/><rect x="30" y="-6" width="7" height="7" rx="1" fill="#c1603d"/><rect x="-6" y="3" width="7" height="7" rx="1" fill="#f2e8d8"/><rect x="3" y="3" width="7" height="7" rx="1" fill="#c1603d"/><rect x="12" y="3" width="7" height="7" rx="1" fill="#f2e8d8"/><rect x="21" y="3" width="7" height="7" rx="1" fill="#c1603d"/><rect x="30" y="3" width="7" height="7" rx="1" fill="#f2e8d8"/><rect x="-6" y="12" width="7" height="7" rx="1" fill="#c1603d"/><rect x="3" y="12" width="7" height="7" rx="1" fill="#f2e8d8"/><rect x="12" y="12" width="16" height="7" rx="1" fill="#7aa24a"/><rect x="30" y="12" width="7" height="7" rx="1" fill="#c1603d"/><rect x="-6" y="21" width="7" height="7" rx="1" fill="#b1aba1"/><rect x="3" y="21" width="7" height="7" rx="1" fill="#c1603d"/><rect x="12" y="21" width="7" height="7" rx="1" fill="#f2e8d8"/><rect x="21" y="21" width="7" height="7" rx="1" fill="#c1603d"/><rect x="30" y="21" width="7" height="7" rx="1" fill="#f2e8d8"/><rect x="-6" y="30" width="7" height="7" rx="1" fill="#f2e8d8"/><rect x="3" y="30" width="7" height="7" rx="1" fill="#f2e8d8"/><rect x="12" y="30" width="7" height="7" rx="1" fill="#c1603d"/><rect x="21" y="30" width="7" height="7" rx="1" fill="#f2e8d8"/></g><path d="M4.5 13.5h11.2a3.3 3.3 0 0 0 .3-6.6 4.6 4.6 0 0 0-8.8-.6 3.6 3.6 0 0 0-2.7 7.2z" fill="#3c5a78" opacity=".22" transform="translate(1.6 1.8)"/><path d="M4.5 13.5h11.2a3.3 3.3 0 0 0 .3-6.6 4.6 4.6 0 0 0-8.8-.6 3.6 3.6 0 0 0-2.7 7.2z" fill="#fff"/></g></svg>
           </span>
           <div class="body">
-            <h3>Barberà des de dalt <small>barbera.deiyx.cat</small></h3>
+            <h3>Barberà des del cel <small>barbera.deiyx.cat</small></h3>
             <p>Barberà del Vallès en 3D: cada edifici del Cadastre amb l'alçada i la coberta del LiDAR, carrers, arbres i el relleu de l'ICGC. Pintat per ús, antiguitat o el que encara permet el planejament, amb una línia de temps.</p>
             <span class="chips"><span>3D</span><span>Cadastre</span><span>LiDAR</span><span>Planejament</span></span>
             <span class="go">Obre la maqueta →</span>
