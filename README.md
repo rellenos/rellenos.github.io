@@ -15,3 +15,12 @@ Portada del domini: llista de projectes, cadascun al seu subdomini.
   la versió i les novetats; i la versió a `rulepanel/index.html` i a la targeta de la portada. Cada fitxer ha de fer
   menys de 100 MB (límit de GitHub).
 - Captures: `D:\rp\itch\<versió>\capturas\{dark,light}`, a `rulepanel/img/` amb el sufix del tema.
+
+## Recursos i galeria (de l'antic deiyx, repo `rellenos/deiyx`)
+
+- `recursos/`: la llista d'enllaços de l'antiga «weboteca», revisada (sense duplicats ni enllaços caiguts).
+- `galeria/`: les imatges de l'antiga galeria en WebP (màx. 1800 px, miniatures de 640 px a `t/`). Les dades i els
+  títols són a `galeria/data.js`; per afegir una imatge, posa-la a `galeria/img/<secció>/` i a `t/`, i afegeix-la a
+  `data.js` amb la mida. El pixel art porta `px: true` (es mostra amb píxels quadrats).
+- `img/projectes/`: logos dels projectes de la secció Feina.
+- `assets/site.css`: estil comú de les pàgines interiors.

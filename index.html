@@ -68,12 +68,25 @@
     .stripe i:nth-child(1) { background: #ff3b30; } .stripe i:nth-child(2) { background: #ffd60a; } .stripe i:nth-child(3) { background: #2fbf71; }
     .stripe i:nth-child(4) { background: #4f7bff; } .stripe i:nth-child(5) { background: #ff3df0; }
 
+    .cover-logo { background: #1b1d21; aspect-ratio: 16 / 7; padding: 0 12%; }
+    .cover-logo img { width: 100%; max-height: 46%; object-fit: contain; }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-3 .body { padding: 16px 18px 18px; gap: 8px; }
+    .grid-3 h3 { font-size: 18px; }
+    .grid-3 p { font-size: 14.5px; }
+    .more { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: center; padding: 20px 22px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; text-decoration: none; transition: border-color .15s, transform .15s; }
+    .more:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .more .ic { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; background: var(--chip); color: var(--accent); }
+    .more .ic svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .more h3 { margin: 0 0 2px; font-size: 19px; font-weight: 600; }
+    .more p { margin: 0; color: var(--muted); font-size: 14.5px; }
+    .contact { display: flex; flex-wrap: wrap; gap: 6px 16px; }
     footer { border-top: 1px solid var(--line); padding-top: 18px; color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
     footer a { color: var(--muted); }
 
     @media (max-width: 760px) {
       .wrap { padding-block: 44px 32px; gap: 44px; }
-      .grid { grid-template-columns: minmax(0, 1fr); }
+      .grid, .grid-3 { grid-template-columns: minmax(0, 1fr); }
       .wide { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
       .wide .cover { aspect-ratio: 2115 / 1005; }
       .wide .body { padding: 20px 22px 22px; }
@@ -89,6 +102,10 @@
       <nav class="jump" aria-label="Seccions">
         <a href="#mapes">Mapes</a>
         <a href="#jocs">Jocs</a>
+        <a href="#eines">Eines</a>
+        <a href="#feina">Feina</a>
+        <a href="recursos/">Recursos</a>
+        <a href="galeria/">Galeria</a>
       </nav>
     </header>
 
@@ -144,9 +161,76 @@
       </div>
     </section>
 
+    <section aria-labelledby="eines">
+      <h2 id="eines">Eines</h2>
+      <p class="sub">Petites utilitats per a coses del dia a dia.</p>
+      <div class="grid">
+        <a class="card" href="https://wallacost.deiyx.com/">
+          <span class="cover cover-logo" aria-hidden="true"><img src="img/projectes/wallacost.webp" alt="" width="800" height="171" loading="lazy"></span>
+          <div class="body">
+            <h3>Wallacost <small>wallacost.deiyx.com</small></h3>
+            <p>Calcula el cost final d'una venda a Wallapop: el preu del producte, l'enviament i l'assegurança.</p>
+            <span class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></span>
+            <span class="go">Obre la calculadora →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section aria-labelledby="feina">
+      <h2 id="feina">Feina</h2>
+      <p class="sub">Webs i aplicacions fetes per a empreses.</p>
+      <div class="grid grid-3">
+        <a class="card" href="https://zupanel.com/">
+          <span class="cover cover-logo" aria-hidden="true"><img src="img/projectes/zupanel.webp" alt="" width="800" height="250" loading="lazy"></span>
+          <div class="body">
+            <h3>ZuPanel</h3>
+            <p>Aplicació web de gestió de clients, facturació i inventari, senzilla i modular. Homologada per a VeriFactu (AEAT), amb administració i control horari.</p>
+            <span class="chips"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></span>
+          </div>
+        </a>
+        <a class="card" href="https://v16.globalchip.es/">
+          <span class="cover cover-logo" aria-hidden="true"><img src="img/projectes/globalchip.webp" alt="" width="800" height="298" loading="lazy"></span>
+          <div class="body">
+            <h3>Globalchip V16</h3>
+            <p>Pàgina de presentació de la balisa V16 del fabricant Globalchip.</p>
+            <span class="chips"><span>React</span><span>Next.js</span><span>Tailwind</span></span>
+          </div>
+        </a>
+        <a class="card" href="https://www.domaut.com/">
+          <span class="cover cover-logo" aria-hidden="true"><img src="img/projectes/domaut.webp" alt="" width="800" height="85" loading="lazy"></span>
+          <div class="body">
+            <h3>Domaut</h3>
+            <p>Web de venda a l'engròs de domòtica i detectors del fabricant Domaut, amb gestió de productes, estoc i formularis.</p>
+            <span class="chips"><span>HTML</span><span>PHP</span><span>Bootstrap</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section aria-labelledby="mes">
+      <h2 id="mes">I més</h2>
+      <div class="grid">
+        <a class="more" href="recursos/">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span>
+          <div><h3>Recursos</h3><p>Webs que val la pena tenir a mà: trens, mapes, eines i alguna curiositat.</p></div>
+        </a>
+        <a class="more" href="galeria/">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></span>
+          <div><h3>Galeria</h3><p>Mapes de transport, dibuixos, fotos de trens i l'exposició dels 75 anys de SEAT.</p></div>
+        </a>
+      </div>
+    </section>
+
     <footer>
       <span>deiyx.cat · 2026</span>
-      <span><a href="https://github.com/rellenos">GitHub</a> · <a href="https://deiyx.itch.io/">itch.io</a></span>
+      <span class="contact">
+        <a href="https://github.com/rellenos">GitHub</a>
+        <a href="https://deiyx.itch.io/">itch.io</a>
+        <a href="https://www.instagram.com/fotopicturas/">Instagram</a>
+        <a href="https://x.com/deicedcream">X</a>
+        <span>Discord: deiyx</span>
+      </span>
     </footer>
   </main>
 </body>

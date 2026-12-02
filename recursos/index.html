@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Recursos · deiyx.cat</title>
+  <meta name="description" content="Webs que val la pena tenir a mà: trens i transport, mapes i geografia, eines, jocs i alguna curiositat.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/site.css">
+  <style>
+    .cats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+    .cat { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px 12px; scroll-margin-top: 16px; }
+    .cat ul { list-style: none; margin: 0; padding: 0; }
+    .cat li + li { border-top: 1px solid var(--line); }
+    .cat a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: baseline; padding: 10px 0; text-decoration: none; }
+    .cat a:hover b { color: var(--accent); }
+    .cat b { font-weight: 600; }
+    .cat small { color: var(--muted); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 14em; }
+    .cat a span { grid-column: 1 / -1; color: var(--muted); font-size: 14px; }
+    @media (max-width: 760px) { .cats { grid-template-columns: minmax(0, 1fr); } .cat small { display: none; } }
+  </style>
+</head>
+<body>
+  <header class="wrap top">
+    <a class="home" href="/">deiyx<span>.</span>cat</a>
+    <nav aria-label="Seccions del web"><a href="/#mapes">Projectes</a><a href="./" aria-current="page">Recursos</a><a href="../galeria/">Galeria</a></nav>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h1>Recursos</h1>
+      <p>Webs que val la pena tenir a mà: trens i transport, mapes, eines i alguna curiositat. Totes són d'altres; aquí només les deso.</p>
+      <nav class="chips-nav" aria-label="Categories">
+        <a href="#trens">Trens i transport</a><a href="#mapes">Mapes i geografia</a><a href="#eines">Eines</a><a href="#jocs">Jocs</a><a href="#cinema">Cinema</a><a href="#botigues">Botigues</a><a href="#altres">Altres</a>
+      </nav>
+    </div>
+
+    <div class="cats">
+      <section class="cat" id="trens">
+        <h2>Trens i transport</h2>
+        <ul>
+          <li><a href="https://www.trenscat.cat/"><b>Trenscat</b><small>trenscat.cat</small><span>Història i fitxes del ferrocarril a Catalunya.</span></a></li>
+          <li><a href="https://www.femvalles.cat/"><b>Fem Vallès</b><small>femvalles.cat</small></a></li>
+          <li><a href="https://positren.nebulacodex.com/"><b>Trens en temps real</b><small>positren.nebulacodex.com</small><span>On són ara els trens d'Espanya, sobre el mapa.</span></a></li>
+          <li><a href="https://www.adif.es/comunicacion/diccionario-ferroviario"><b>Diccionari ferroviari</b><small>adif.es</small><span>Tot el vocabulari del ferrocarril, d'Adif.</span></a></li>
+          <li><a href="https://albertguillaumes.cat/intervals/"><b>Intervals del metro</b><small>albertguillaumes.cat</small><span>Cada quan passa el metro de Barcelona.</span></a></li>
+          <li><a href="http://estacions.albertguillaumes.cat/"><b>Estacions en 3D</b><small>estacions.albertguillaumes.cat</small><span>Les estacions de metro per dins, en tres dimensions.</span></a></li>
+          <li><a href="https://www.londonunderground.live/"><b>Metro de Londres en directe</b><small>londonunderground.live</small></a></li>
+          <li><a href="https://cartometro.com/"><b>Cartometro</b><small>cartometro.com</small><span>Mapes ferroviaris de tot el món.</span></a></li>
+          <li><a href="https://www.chronotrains.com/es"><b>Chronotrains</b><small>chronotrains.com</small><span>Fins on arribes en tren en 5 hores.</span></a></li>
+          <li><a href="https://es.electrotren.com/"><b>Electrotren</b><small>electrotren.com</small><span>Models de trens a escala.</span></a></li>
+        </ul>
+      </section>
+
+      <section class="cat" id="mapes">
+        <h2>Mapes i geografia</h2>
+        <ul>
+          <li><a href="https://www.google.com/maps/d/viewer?mid=1TD0xlObQe3tfNNn2-dN3dTDW9_w2CAM"><b>Castells de la Corona d'Aragó</b><small>google.com/maps</small></a></li>
+          <li><a href="https://cartotecadigital.icgc.cat/digital/collection/minutes/id/951/"><b>Mapa antic de Barberà</b><small>cartotecadigital.icgc.cat</small></a></li>
+          <li><a href="https://visors.icgc.cat/ulldeltemps/"><b>Ull del temps</b><small>visors.icgc.cat</small><span>Ortofotos històriques de Catalunya.</span></a></li>
+          <li><a href="https://visors.icgc.cat/comparador-historic/"><b>Comparador històric</b><small>visors.icgc.cat</small><span>Dues èpoques del mateix lloc, una al costat de l'altra.</span></a></li>
+          <li><a href="https://tomforth.co.uk/circlepopulations/"><b>Població en un cercle</b><small>tomforth.co.uk</small></a></li>
+          <li><a href="https://www.maps.ie/population/"><b>Població en una àrea</b><small>maps.ie</small></a></li>
+          <li><a href="https://nuclearsecrecy.com/nukemap/"><b>Nukemap</b><small>nuclearsecrecy.com</small></a></li>
+          <li><a href="https://fitzlab.shinyapps.io/cityapp/"><b>Així serà el clima de la teva ciutat d'aquí a uns anys</b><small>fitzlab.shinyapps.io</small></a></li>
+          <li><a href="https://maer-catalunya.vercel.app/"><b>Mitjans aeris de Catalunya</b><small>maer-catalunya.vercel.app</small></a></li>
+          <li><a href="https://www.atm.cat/documents/20121/103247/pdI+2021-2030+Plànol+proposta+d%27actuacions.+Fase+A.jpg/2d8905b6-dd59-1c77-dcb5-0ee1cea39d34?t=1642584517363"><b>Pla Director d'Infraestructures 2021-2030</b><small>atm.cat</small></a></li>
+          <li><a href="https://sig.gencat.cat/visors/hipermapa.html?background=icgc_mapa_estandard&amp;bg_transp=1&amp;BBOX=-51568,4430393,831927,4819055&amp;layers=ATMOSFERA_MAPA_SQM_2024&amp;styles=0&amp;transparency=1"><b>Contaminació lumínica de Catalunya</b><small>sig.gencat.cat</small></a></li>
+        </ul>
+      </section>
+
+      <section class="cat" id="eines">
+        <h2>Eines</h2>
+        <ul>
+          <li><a href="https://archive.is/"><b>archive.today</b><small>archive.is</small><span>Llegir articles sense subscripció.</span></a></li>
+          <li><a href="https://web.archive.org/"><b>Wayback Machine</b><small>web.archive.org</small><span>Com era una web fa anys.</span></a></li>
+          <li><a href="https://eternalboxmirror.xyz/jukebox_index.html"><b>Eternal Jukebox</b><small>eternalboxmirror.xyz</small><span>Una cançó que no s'acaba mai (antiga, però funciona).</span></a></li>
+          <li><a href="https://anvaka.github.io/city-roads/"><b>City Roads</b><small>anvaka.github.io</small><span>Totes les carreteres d'una ciutat en un dibuix.</span></a></li>
+          <li><a href="https://azgaar.github.io/Fantasy-Map-Generator/"><b>Generador de mapes fantàstics</b><small>azgaar.github.io</small></a></li>
+          <li><a href="https://app.monopro.org/pixel/"><b>Pixelador</b><small>monopro.org</small><span>Converteix una imatge en pixel art.</span></a></li>
+          <li><a href="https://saferlayer.com/"><b>SaferLayer</b><small>saferlayer.com</small><span>Marca d'aigua per a documents que envies.</span></a></li>
+          <li><a href="https://www.virustotal.com/gui/home/upload"><b>VirusTotal</b><small>virustotal.com</small><span>Analitza un fitxer amb desenes d'antivirus.</span></a></li>
+        </ul>
+      </section>
+
+      <section class="cat" id="jocs">
+        <h2>Jocs</h2>
+        <ul>
+          <li><a href="https://lunamoreno.itch.io/rodalies"><b>Un dia gens extraordinari</b><small>itch.io</small><span>Un joc sobre Rodalies.</span></a></li>
+          <li><a href="https://barcelona-metro.netlify.app/"><b>Joc de les estacions de metro</b><small>barcelona-metro.netlify.app</small><span>Quantes estacions del metro de Barcelona recordes?</span></a></li>
+        </ul>
+      </section>
+
+      <section class="cat" id="cinema">
+        <h2>Cinema i llistes</h2>
+        <ul>
+          <li><a href="https://letterboxd.com/conchiclator/list/movies-that-sound-like-fortnite-locations/"><b>Pel·lícules que sonen a llocs de Fortnite</b><small>letterboxd.com</small></a></li>
+          <li><a href="https://letterboxd.com/teenagebabyrage/list/that-one-scene-in-lazy-town/"><b>Pel·lícules que semblen aquella escena de Lazy Town</b><small>letterboxd.com</small></a></li>
+        </ul>
+      </section>
+
+      <section class="cat" id="botigues">
+        <h2>Botigues i productes</h2>
+        <ul>
+          <li><a href="https://transportpublic.org/producte/poster-de-la-xarxa-ferroviaria-catalana/"><b>Pòster de la xarxa ferroviària catalana</b><small>transportpublic.org</small></a></li>
+          <li><a href="https://transportpublic.org/producte/poster-catalunya-sobre-rails/"><b>Pòster Catalunya sobre rails</b><small>transportpublic.org</small></a></li>
+          <li><a href="https://cosacostra.com/"><b>Coixins de trens</b><small>cosacostra.com</small></a></li>
+          <li><a href="https://barretines.cat/productes/"><b>Barretines</b><small>barretines.cat</small></a></li>
+          <li><a href="https://tabarnia.org/tienda/producto/dni-de-tabarnia/"><b>DNI de Tabàrnia</b><small>tabarnia.org</small></a></li>
+        </ul>
+      </section>
+
+      <section class="cat" id="altres">
+        <h2>Altres</h2>
+        <ul>
+          <li><a href="https://aeroclub.es/ca/"><b>Aeroclub de Sabadell</b><small>aeroclub.es</small></a></li>
+          <li><a href="https://bdvcastell.wordpress.com/"><b>Castell de Barberà</b><small>bdvcastell.wordpress.com</small></a></li>
+          <li><a href="https://urbanity.one/"><b>Urbanity</b><small>urbanity.one</small><span>Fòrum d'urbanisme.</span></a></li>
+          <li><a href="https://www.wikibarrio.es/"><b>Wikibarrio</b><small>wikibarrio.es</small><span>Estadístiques de cada barri d'Espanya.</span></a></li>
+          <li><a href="https://www.escrapalia.com/es"><b>Escrapalia</b><small>escrapalia.com</small><span>Subhastes industrials.</span></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="wrap site">
+    <span><a href="/">deiyx.cat</a> · 2026</span>
+    <span class="contact"><a href="https://github.com/rellenos">GitHub</a><a href="https://deiyx.itch.io/">itch.io</a><a href="https://www.instagram.com/fotopicturas/">Instagram</a><a href="https://x.com/deicedcream">X</a><span>Discord: deiyx</span></span>
+  </footer>
+</body>
+</html>
