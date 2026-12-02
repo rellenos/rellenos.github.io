@@ -34,6 +34,7 @@ On diverses línies comparteixen un tram es dibuixen en paral·lel. Els projecte
 - `data.js`: companyies, estacions (WGS84), trams (obertura, tancament, electrificació, propietaris successius, font) i
   fites. Recopilat de fonts públiques (Viquipèdia, Trenscat, cronologies de la FCMAF); cada tram en porta la URL.
 - `base.js`: el contorn de Catalunya projectat (generat a partir de `catalunya.geojson` de Xarxa).
-- `schema.js`: el plànol esquemàtic (per defecte): amplia les zones denses (sobretot Barcelona), traça les línies a 0°/45°/90°
-  entre estacions d'enllaç i hi reparteix la resta; el contorn de Catalunya, igual. «Mapa» mostra les posicions reals.
+- `schema.js`: el plànol esquemàtic: amplia les zones denses (sobretot Barcelona); cada línia passa per les estacions
+  d'enllaç i per les que calen per seguir el recorregut real, amb trams a 0°/45°/90°; la resta d'estacions, al punt de la
+  línia més proper. El contorn de Catalunya és un polígon de costats a 0°/45°/90°.
 - `ferrocarril.js`: el visor (SVG, zoom i arrossegament, línia de temps, llegenda amb km per companyia, fitxa del tram).
