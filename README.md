@@ -24,3 +24,13 @@ Portada del domini: llista de projectes, cadascun al seu subdomini.
   `data.js` amb la mida. El pixel art porta `px: true` (es mostra amb píxels quadrats).
 - `img/projectes/`: logos dels projectes de la secció Feina.
 - `assets/site.css`: estil comú de les pàgines interiors.
+
+## Camins de ferro (`ferrocarril/`)
+
+Història del ferrocarril a Catalunya amb un control lliscant d'anys (1848–1980): cada tram, del color de la companyia
+que n'era propietària aquell any, fins a RENFE (1941) i FGC (1979). Més endavant, al seu subdomini.
+
+- `data.js`: companyies, estacions (WGS84), trams (obertura, tancament, electrificació, propietaris successius, font) i
+  fites. Recopilat de fonts públiques (Viquipèdia, Trenscat, cronologies de la FCMAF); cada tram en porta la URL.
+- `base.js`: el contorn de Catalunya projectat (generat a partir de `catalunya.geojson` de Xarxa).
+- `ferrocarril.js`: el visor (SVG, zoom i arrossegament, línia de temps, llegenda amb km per companyia, fitxa del tram).
