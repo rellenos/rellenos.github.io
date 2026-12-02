@@ -19,7 +19,7 @@ Portada del domini: llista de projectes, cadascun al seu subdomini.
 ## Recursos i galeria (de l'antic deiyx, repo `rellenos/deiyx`)
 
 - `recursos/`: la llista d'enllaços de l'antiga «weboteca», revisada (sense duplicats ni enllaços caiguts).
-- `galeria/`: les imatges de l'antiga galeria en WebP (màx. 1800 px, miniatures de 640 px a `t/`). Les dades i els
+- `galeria/`: les imatges de l'antiga galeria en WebP (la secció SEAT 75 està amagada: les imatges són a `galeria/img/seat/`, fora de `data.js`) (màx. 1800 px, miniatures de 640 px a `t/`). Les dades i els
   títols són a `galeria/data.js`; per afegir una imatge, posa-la a `galeria/img/<secció>/` i a `t/`, i afegeix-la a
   `data.js` amb la mida. El pixel art porta `px: true` (es mostra amb píxels quadrats).
 - `img/projectes/`: logos dels projectes de la secció Feina.

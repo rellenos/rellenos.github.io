@@ -1,4 +1,5 @@
 // Generated: sections and images of the gallery (img/<section>/<file>, thumbnails in img/<section>/t/)
+// Hidden for now: the SEAT 75 section (images still in img/seat/)
 window.GALLERY = [
  {
   "id": "mapes",
@@ -360,34 +361,6 @@ window.GALLERY = [
     "w": 948,
     "h": 758,
     "title": "Tramvia"
-   }
-  ]
- },
- {
-  "id": "seat",
-  "name": "SEAT 75",
-  "text": "L'exposició de cotxes històrics pels 75 anys de SEAT.",
-  "items": [
-   {
-    "f": "600.webp",
-    "t": "t/600.webp",
-    "w": 1800,
-    "h": 1350,
-    "title": "SEAT 600"
-   },
-   {
-    "f": "800.webp",
-    "t": "t/800.webp",
-    "w": 1800,
-    "h": 1350,
-    "title": "SEAT 800"
-   },
-   {
-    "f": "124.webp",
-    "t": "t/124.webp",
-    "w": 1800,
-    "h": 1350,
-    "title": "SEAT 124"
    }
   ]
  }
