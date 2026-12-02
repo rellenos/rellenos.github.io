@@ -36,5 +36,5 @@ On diverses línies comparteixen un tram es dibuixen en paral·lel. Els projecte
 - `base.js`: el contorn de Catalunya projectat (generat a partir de `catalunya.geojson` de Xarxa).
 - `schema.js`: el plànol esquemàtic: amplia les zones denses (sobretot Barcelona); cada línia passa per les estacions
   d'enllaç i per les que calen per seguir el recorregut real, amb trams a 0°/45°/90°; la resta d'estacions, al punt de la
-  línia més proper. Sense contorn de Catalunya: tot és terra excepte el mar, darrere una costa de pocs trams a 45°/90°.
+  línia més proper. Sense contorn de Catalunya: tot és terra excepte el mar, darrere una costa de quatre costats (vertical, 45°, horitzontal, 45°), com els plànols antics.
 - `ferrocarril.js`: el visor (SVG, zoom i arrossegament, línia de temps, llegenda amb km per companyia, fitxa del tram).
