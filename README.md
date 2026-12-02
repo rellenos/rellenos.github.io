@@ -27,8 +27,9 @@ Portada del domini: llista de projectes, cadascun al seu subdomini.
 
 ## Camins de ferro (`ferrocarril/`)
 
-Història del ferrocarril a Catalunya amb un control lliscant d'anys (1848–1980): cada tram, del color de la companyia
-que n'era propietària aquell any, fins a RENFE (1941) i FGC (1979). Més endavant, al seu subdomini.
+Història del ferrocarril a Catalunya amb un control lliscant d'anys (1848–2026 i els projectes amb data prevista): cada tram, del color de la companyia
+que n'era propietària aquell any: les primeres companyies, RENFE (1941), FGC (1979), Adif (2005). Més endavant, al seu subdomini.
+On diverses línies comparteixen un tram es dibuixen en paral·lel. Els projectes (`planned: true`, amb `status`) surten en ratllat.
 
 - `data.js`: companyies, estacions (WGS84), trams (obertura, tancament, electrificació, propietaris successius, font) i
   fites. Recopilat de fonts públiques (Viquipèdia, Trenscat, cronologies de la FCMAF); cada tram en porta la URL.
