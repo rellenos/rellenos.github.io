@@ -33,4 +33,6 @@ que n'era propietària aquell any, fins a RENFE (1941) i FGC (1979). Més endava
 - `data.js`: companyies, estacions (WGS84), trams (obertura, tancament, electrificació, propietaris successius, font) i
   fites. Recopilat de fonts públiques (Viquipèdia, Trenscat, cronologies de la FCMAF); cada tram en porta la URL.
 - `base.js`: el contorn de Catalunya projectat (generat a partir de `catalunya.geojson` de Xarxa).
+- `schema.js`: el plànol esquemàtic (per defecte): amplia les zones denses (sobretot Barcelona), traça les línies a 0°/45°/90°
+  entre estacions d'enllaç i hi reparteix la resta; el contorn de Catalunya, igual. «Mapa» mostra les posicions reals.
 - `ferrocarril.js`: el visor (SVG, zoom i arrossegament, línia de temps, llegenda amb km per companyia, fitxa del tram).
