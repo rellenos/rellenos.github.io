@@ -47,7 +47,8 @@ On diverses línies comparteixen un tram es dibuixen en paral·lel. Els projecte
 
 ## Barberà vota (`barbera-vota/`)
 
-Totes les eleccions a Barberà del Vallès des del 1976 (municipals, Parlament, Congrés, europees i referèndums): evolució
+Totes les eleccions a Barberà del Vallès des del 1976 (municipals, Parlament, Congrés, europees i referèndums), i les de la
+Segona República amb vots per a Santa Maria de Barberà (Corts 1931 i 1936, Parlament 1932; dataset x8yr-e7bz i 782f-b47q): evolució
 del vot per famílies de partits, detall de cada elecció (candidatures, regidors electes, alcaldes), participació.
 Dades: Dades Obertes Catalunya («Processos electorals» tgns-3xuy, ntc4-rnwr, irrv-2mfc, xnfg-weec i l'historial
 d'alcaldes 2v2p-vu4h), convertides a `data.js` amb un script (famílies de partits per sigles).
