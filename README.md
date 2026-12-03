@@ -33,6 +33,9 @@ On diverses línies comparteixen un tram es dibuixen en paral·lel. Els projecte
 
 - `data.js`: companyies, estacions (WGS84), trams (obertura, tancament, electrificació, propietaris successius, font) i
   fites. Recopilat de fonts públiques (Viquipèdia, Trenscat, cronologies de la FCMAF); cada tram en porta la URL.
+- Estacions d'avui (`halts` a cada tram): totes les de Rodalies, Renfe i FGC, tretes de l'índex GTFS de Xarxa i assignades al
+  tram més proper; surten quan el tram és obert. Els noms es col·loquen on caben (dreta, esquerra, dalt, baix) per ordre
+  d'importància; al mòbil, només les ciutats principals.
 - `base.js`: el contorn de Catalunya projectat (generat a partir de `catalunya.geojson` de Xarxa).
 - `schema.js`: el plànol esquemàtic: amplia les zones denses (sobretot Barcelona); cada línia passa per les estacions
   d'enllaç i per les que calen per seguir el recorregut real, amb trams a 0°/45°/90°; la resta d'estacions, al punt de la
