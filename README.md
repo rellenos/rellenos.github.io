@@ -44,3 +44,10 @@ On diverses línies comparteixen un tram es dibuixen en paral·lel. Els projecte
   del Llobregat i de l'Ebre, frontera de Ponent), amb costats a 0°/45°/90°; la costa s'aparta mar endins fins que totes les
   estacions queden a terra. Fronteres terrestres en ratllat, mar en blau, territoris veïns en gris.
 - `ferrocarril.js`: el visor (SVG, zoom i arrossegament, línia de temps, llegenda amb km per companyia, fitxa del tram).
+
+## Barberà vota (`barbera-vota/`)
+
+Totes les eleccions a Barberà del Vallès des del 1976 (municipals, Parlament, Congrés, europees i referèndums): evolució
+del vot per famílies de partits, detall de cada elecció (candidatures, regidors electes, alcaldes), participació.
+Dades: Dades Obertes Catalunya («Processos electorals» tgns-3xuy, ntc4-rnwr, irrv-2mfc, xnfg-weec i l'historial
+d'alcaldes 2v2p-vu4h), convertides a `data.js` amb un script (famílies de partits per sigles).
