@@ -53,3 +53,9 @@ Segona República amb vots per a Santa Maria de Barberà (Corts 1931 i 1936, Par
 del vot per famílies de partits, detall de cada elecció (candidatures, regidors electes, alcaldes), participació.
 Dades: Dades Obertes Catalunya («Processos electorals» tgns-3xuy, ntc4-rnwr, irrv-2mfc, xnfg-weec i l'historial
 d'alcaldes 2v2p-vu4h), convertides a `data.js` amb un script (famílies de partits per sigles).
+
+Cada elecció té la seva pàgina, `eleccio.html?id=M20231`. Hi ha la taula de resultats amb la variació respecte de
+l'anterior i l'hemicicle dels escons (o un semicercle de vot quan no n'hi ha). També hi ha els regidors i alcaldes del
+mandat, la comparació per famílies i els resultats per secció censal (`seccions.js`, del vot per seccions de ntc4-rnwr).
+Des del 2015 hi ha un mapa de les 23 seccions amb el guanyador o el vot de cada candidatura. Els contorns surten de la
+capa de seccions del Cens 2023 de l'INE (servei ArcGIS de ine.es) i són a `seccions-geo.js`, ja en camins SVG.
