@@ -1,0 +1,90 @@
+/* Catalunya sobre rails: the trains as cards cut out of the drawing, grouped, and a sheet with each one's data. */
+:root { --paper: #d3bb97; --paper-ink: #3b2a22; --frame: #5f1428; --future: #2e7d6b; --old: #8a5a2b; }
+@media (prefers-color-scheme: dark) { :root { --future: #59c2a7; --old: #d39a5d; } }
+
+.bar { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 22px; }
+.bar .chips-nav { margin-top: 0; align-items: center; }
+.chips-nav .lbl { font-size: 13px; color: var(--muted); margin-right: 2px; }
+.toc { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 16px; font-size: 14px; }
+.toc a { color: var(--muted); text-decoration: none; }
+.toc a:hover { color: var(--text); }
+.toc a small { opacity: .7; margin-left: 3px; }
+
+.grp { margin-top: 36px; scroll-margin-top: 16px; }
+.grp > header { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+.grp > header h2 { margin: 0; color: var(--text); }
+.grp > header .n { color: var(--muted); font-size: 14px; }
+.grp > p { margin: -4px 0 14px; color: var(--muted); max-width: 46em; }
+.grp.old > header h2 { color: var(--old); }
+
+/* the cards: a piece of the drawing's paper with the train on it */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 10px; }
+.tr { position: relative; display: grid; grid-template-rows: 128px auto; padding: 0; border: 0; border-radius: 12px; background: var(--paper); color: var(--paper-ink); cursor: pointer; text-align: center; font: inherit; overflow: hidden; box-shadow: inset 0 0 0 3px rgba(95, 20, 40, .0); transition: transform .15s, box-shadow .15s; }
+.tr:hover { transform: translateY(-2px); box-shadow: inset 0 0 0 3px var(--frame); }
+.tr:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.tr .art { display: grid; place-items: end center; padding-bottom: 6px; }
+.tr .cap { padding: 6px 8px 10px; background: rgba(59, 42, 34, .07); }
+.tr .cap b { display: block; font-family: var(--font-display); font-size: 21px; line-height: 1.05; letter-spacing: .03em; }
+.tr .cap small { display: block; font-size: 12px; line-height: 1.3; opacity: .8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tr .tag { position: absolute; top: 8px; left: 8px; font-size: 11px; font-weight: 600; letter-spacing: .02em; padding: 1px 7px; border-radius: 999px; background: var(--future); color: #fff; }
+.tr .tag.old { background: var(--old); }
+.tr[hidden] { display: none; }
+
+/* a train out of the drawing: a window on the whole picture */
+.spr { display: block; background-repeat: no-repeat; image-rendering: pixelated; }
+/* a train not in the drawing yet: a plain outline */
+.ghost { width: 64px; height: 92px; border: 3px dashed rgba(59, 42, 34, .45); border-radius: 18px 18px 8px 8px; display: grid; place-items: center; font-family: var(--font-display); font-size: 28px; color: rgba(59, 42, 34, .5); }
+
+/* the sheet */
+.sheet { border: 0; padding: 0; width: min(760px, 100vw); max-height: min(92dvh, 1000px); border-radius: 18px; background: var(--card); color: var(--text); overflow: auto; }
+.sheet::backdrop { background: rgba(10, 11, 13, .7); }
+.sheet article { padding: 24px 26px 28px; }
+.sheet button { position: absolute; border: 0; background: var(--chip); color: var(--text); width: 40px; height: 40px; border-radius: 50%; cursor: pointer; display: grid; place-items: center; }
+.sheet button:hover { background: var(--line); }
+.sheet button svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sheet .close { top: 12px; right: 12px; }
+.sheet .prev { top: 12px; right: 108px; }
+.sheet .next { top: 12px; right: 60px; }
+.sh-top { display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: end; padding-right: 150px; }
+.sh-art { display: flex; gap: 8px; background: var(--paper); border-radius: 12px; padding: 12px 14px 8px; }
+.sh-top h3 { font-family: var(--font-display); font-size: 40px; line-height: .95; margin: 0 0 4px; }
+.sh-top .sub { color: var(--muted); margin: 0 0 8px; }
+.pills { display: flex; flex-wrap: wrap; gap: 5px; }
+.pill { font-size: 12.5px; font-weight: 600; padding: 2px 8px; border-radius: 6px; background: var(--chip); }
+.pill.st-future { background: var(--future); color: #fff; }
+.pill.st-heritage { background: var(--old); color: #fff; }
+.note { margin: 18px 0 0; font-size: 15.5px; }
+.lines { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; }
+.ln { font-size: 12px; font-weight: 700; padding: 1px 6px; border-radius: 4px; background: var(--chip); }
+.sheet h4 { font-family: var(--font-display); font-size: 17px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 24px 0 8px; font-weight: 600; }
+.facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; margin: 0; }
+.facts div { border: 1px solid var(--line); border-radius: 9px; padding: 7px 11px; }
+.facts dt { font-size: 12px; color: var(--muted); }
+.facts dd { margin: 0; font-weight: 600; font-size: 15px; }
+.facts dd small { font-weight: 400; color: var(--muted); font-size: 12px; display: block; }
+.profile { width: 100%; height: auto; display: block; }
+.profile .body { fill: var(--chip); stroke: var(--text); stroke-width: 1.5; }
+.profile .win { fill: var(--muted); opacity: .55; }
+.profile .door { fill: var(--livery, var(--accent)); }
+.profile .stripe { fill: var(--livery, var(--accent)); }
+.profile .wheel { fill: var(--text); }
+.profile .rail { stroke: var(--muted); stroke-width: 1.5; }
+.profile .pan { stroke: var(--text); stroke-width: 1.5; fill: none; }
+.profile text { fill: var(--muted); font-size: 12px; font-family: var(--font-body); }
+.form { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+.src { margin: 0; padding-left: 18px; font-size: 13px; color: var(--muted); }
+.src a { color: var(--muted); word-break: break-all; }
+.unv { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+
+.credit { color: var(--muted); font-size: 14px; margin-top: 40px; max-width: 46em; }
+.credit a { color: var(--accent); }
+
+@media (max-width: 640px) {
+  .cards { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
+  .tr { grid-template-rows: 104px auto; }
+  .sheet { width: 100vw; max-height: 100dvh; border-radius: 0; height: 100dvh; }
+  .sheet article { padding: 64px 16px 24px; }
+  .sh-top { grid-template-columns: 1fr; padding-right: 0; }
+  .sh-top h3 { font-size: 34px; }
+}
+@media (prefers-reduced-motion: reduce) { .tr { transition: none; } .tr:hover { transform: none; } }

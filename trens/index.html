@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Catalunya sobre rails · deiyx.cat</title>
+  <meta name="description" content="Els trens de Catalunya, els d'ara i els que vindran: alta velocitat, Rodalies, regionals, FGC, metro i tramvia, amb les dades i l'esquema de cada un.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="trens.css">
+</head>
+<body>
+  <header class="wrap top">
+    <a class="home" href="/">deiyx<span>.</span>cat</a>
+    <nav aria-label="Seccions del web"><a href="/#mapes">Projectes</a><a href="../recursos/">Recursos</a><a href="../galeria/">Galeria</a></nav>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h1>Catalunya sobre rails</h1>
+      <p>Els trens que circulen per Catalunya i els que vindran, dibuixats en pixel art. Toca'n un per veure'n les dades i l'esquema.</p>
+      <div class="bar">
+        <div class="chips-nav" id="group" role="group" aria-label="Agrupa per">
+          <span class="lbl">Agrupa per</span>
+          <button type="button" data-g="op">Operador</button>
+          <button type="button" data-g="svc">Servei</button>
+        </div>
+        <div class="chips-nav" id="status" role="group" aria-label="Mostra">
+          <span class="lbl">Mostra</span>
+          <button type="button" data-s="all">Tots</button>
+          <button type="button" data-s="present">En servei</button>
+          <button type="button" data-s="future">Futurs</button>
+        </div>
+      </div>
+      <nav class="toc" id="toc" aria-label="Grups"></nav>
+    </div>
+    <div id="groups"></div>
+    <noscript><p>Aquesta pàgina necessita JavaScript.</p></noscript>
+    <p class="credit">Dibuix: <a href="../galeria/#dibuixos">Catalunya sobre rails</a>. Dades de fonts públiques (Viquipèdia, operadors, fabricants i premsa ferroviària), enllaçades a cada fitxa; on una dada no s'ha pogut comprovar, no hi és.</p>
+  </main>
+
+  <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+    <article id="sheet-body"></article>
+    <button class="close" type="button" aria-label="Tanca" data-act="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button class="prev" type="button" aria-label="Anterior" data-act="prev"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="next" type="button" aria-label="Següent" data-act="next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </dialog>
+
+  <footer class="wrap site">
+    <span><a href="/">deiyx.cat</a> · 2026</span>
+    <span class="contact"><a href="https://github.com/rellenos">GitHub</a><a href="https://deiyx.itch.io/">itch.io</a><a href="https://www.flickr.com/photos/deiyx/">Flickr</a></span>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="trens.js"></script>
+</body>
+</html>
